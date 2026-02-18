@@ -1,0 +1,8 @@
+path: C:\Users\MADHU\Downloads\crct dt (1) (1)
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['Helmet']
