@@ -4,16 +4,18 @@ from playsound import playsound
 import threading
 
 # Load trained model
-model = YOLO("runs/detect/train10/weights/best.pt")
+model = YOLO("runs/detect/train22/weights/best.pt")
 
 cap = cv2.VideoCapture(0)
 
 alarm_playing = False
 
+import winsound
+
 def play_alarm():
     global alarm_playing
     alarm_playing = True
-    playsound("alarm.mp3")
+    winsound.Beep(1000, 500)  # frequency, duration
     alarm_playing = False
 
 while True:
